@@ -1,0 +1,7 @@
+{
+  "name": "GeoChat AI",
+  "description": "Interactive map-based chatbot using real-time Google Maps data and Search Grounding.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
